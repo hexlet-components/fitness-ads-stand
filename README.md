@@ -1,7 +1,20 @@
+<div align="center">
+
+<a href="https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=fitness-ads-stand">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_white_rus.svg">
+        <img src="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_primary_rus.svg" alt="Хекслет" height="64">
+    </picture>
+</a>
+
 # fitness-ads-stand
 
 [![CI](https://github.com/hexlet-components/fitness-ads-stand/actions/workflows/main.yml/badge.svg)](https://github.com/hexlet-components/fitness-ads-stand/actions/workflows/main.yml)
 [![Check](https://github.com/hexlet-components/fitness-ads-stand/actions/workflows/check.yml/badge.svg)](https://github.com/hexlet-components/fitness-ads-stand/actions/workflows/check.yml)
+
+</div>
+
+Проект создаёт и поддерживает команда [Хекслета](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=fitness-ads-stand), образовательного проекта.
 
 Рекламные площадки вымышленного фитнес-клуба «Пульс» для проекта «Автоматизация воронки лидов» программы «AI-автоматизация» Хекслета. Сайт открыт на <https://hexlet-components.github.io/fitness-ads-stand/>.
 
@@ -23,9 +36,3 @@ mise run dev
 ## Проверки
 
 `mise run check` гоняет тот же набор, что CI: разметку, опечатки, ссылки, workflows, oxfmt, oxlint, tsc, knip и osv-scanner. Тесты сборки ссылок запускает `mise run test`.
-
----
-
-[![Hexlet Ltd. logo](https://raw.githubusercontent.com/Hexlet/assets/master/images/hexlet_logo128.png)](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=fitness-ads-stand)
-
-This repository is created and maintained by the team and the community of Hexlet, an educational project. [Read more about Hexlet](https://hexlet.io/pages/about?utm_source=github&utm_medium=link&utm_campaign=fitness-ads-stand).
